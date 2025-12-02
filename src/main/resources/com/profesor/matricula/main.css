@@ -1,0 +1,14 @@
+.plate {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-border-color: transparent;
+    -fx-padding: 0 6 0 6;
+}
+
+/* Root styles if needed */
+.root {
+    -fx-font-family: "Antonio";
+}
